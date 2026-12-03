@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.vscode/
+venv/
+.venv/
+logs/*
+!logs/.gitkeep
+reports/screenshots/

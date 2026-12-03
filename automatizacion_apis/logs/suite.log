@@ -1,0 +1,11 @@
+00:59:02 INFO talentolab – Iniciando la peticion GET de la publicacion 1
+00:59:02 INFO talentolab – Iniciando la peticion GET de la publicacion 2
+00:59:03 INFO talentolab – Iniciando la peticion GET de la publicacion 3
+00:59:04 INFO talentolab – Iniciando la peticion POST
+00:59:04 INFO talentolab – Iniciando la peticion PUT
+00:59:05 INFO talentolab – Iniciando la peticion DELETE
+00:59:06 INFO talentolab – Iniciando la peticion GET a un endpoint inexistente
+00:59:06 INFO talentolab – Iniciando la peticion GET de una publicacion que no existe
+00:59:07 INFO talentolab – Paso 1: obtener la publicacion 1
+00:59:07 INFO talentolab – Paso 2: obtener el usuario autor (id 1)
+00:59:07 INFO talentolab – Paso 3: obtener las publicaciones de ese usuario
